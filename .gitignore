@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / TypeScript
+node_modules/
+dist/
+build/
+.next/
+
+# Book raw source files (large binaries / copyrighted originals)
+books/*/source/*
+!books/_template/
+!books/*/source/.gitkeep
+
+# Temporary translation outputs, previews & caches
+.artifacts/
+*.tmp
+*.log
+.cache/

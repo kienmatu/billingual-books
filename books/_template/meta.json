@@ -1,0 +1,12 @@
+{
+  "title": "Book Title",
+  "author": "Author Name",
+  "slug": "book-slug",
+  "genre": "fiction | non-fiction | self-help | tech",
+  "style_preset": "literary-fiction",
+  "tone": "Tự nhiên, mạch lạc, giữ đúng văn phong tác giả",
+  "target_level": "B1-B2",
+  "total_chapters": 0,
+  "translated_chapters": 0,
+  "notes": ""
+}

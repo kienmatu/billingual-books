@@ -1,0 +1,19 @@
+{
+  "title": "Watership Down",
+  "author": "Richard Adams",
+  "slug": "watership-down",
+  "genre": "fiction",
+  "style_preset": "literary-fiction",
+  "cover_badge_style": "ribbon",
+  "cover_badge_pos": "bottom-left",
+  "tone": "Văn học giàu hình ảnh, tự nhiên, giữ nhịp kể sử thi pha chút u ám và ấm áp tình đồng đội",
+  "target_level": "B2-C1",
+  "total_chapters": 50,
+  "extra_sections": [
+    "00-front-matter.md",
+    "51-epilogue.md",
+    "52-lapine-glossary.md"
+  ],
+  "translated_chapters": 50,
+  "notes": "Tách từ bản EPUB gốc. Giữ nguyên tên riêng nhân vật và các thuật ngữ tiếng Lapine (Owsla, silflay, hraka, Frith, Inlé...)."
+}
